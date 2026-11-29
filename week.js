@@ -127,44 +127,29 @@ SONGS
  ]
 },
 {
- title: "Noel",
+ title: "The First Noel",
  lyrics: [
   { label: "Verse 1", lines: [
-   "The first Noel, the angel did say",
+   "The First Noel the Angels did say",
    "Was to certain poor shepherds in fields as they lay",
    "In fields where they lay keeping their sheep",
    "On a cold winter's night that was so deep"
  ]},
   { label: "Chorus", lines: [
-   "Noel, Noel",
-   "Noel, Noel",
-   "Born is the King of Israel"
+   "Noel Noel Noel Noel",
+   "Born is the King of Israel!"
  ]},
   { label: "Verse 2", lines: [
-   "Now let us all with one accord",
+   "They looked up and saw a star",
+   "Shining in the East beyond them far",
+   "And to the earth it gave great light",
+   "And so it continued both day and night"
+ ]},
+  { label: "Verse 3", lines: [
+   "Then let us all with one accord",
    "Sing praises to our heavenly Lord",
-   "That hath made Heaven and Earth of naught",
-   "And with his blood mankind has bought"
- ]},
-  { label: "Bridge 1", lines: [
-   "He is born, He is born",
-   "The Son of God has come to dwell",
-   "The King of kings and Lord of lords",
-   "Emmanuel",
-   "He is born, He is born",
-   "Hope for all, now, go and tell",
-   "He has come to save the world",
-   "We sing Noel"
- ]},
-  { label: "Bridge 2", lines: [
-   "Noel, Noel",
-   "Noel, Noel",
-   "The King of kings and Lord of lords",
-   "Emmanuel",
-   "Noel, Noel",
-   "Noel, Noel",
-   "He has come to save the world",
-   "We sing Noel, Noel"
+   "That hath made Heaven and earth of nought",
+   "And with his blood mankind hath bought"
  ]}
  ]
 },
