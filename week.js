@@ -21,11 +21,11 @@ const WEEK = {
 THE HEADER
 -------------------------------------------------------- */
 
- date: "November 29, 2026",
+ date: "December 6, 2026",
 
- season: "The First Sunday of Advent",
+ season: "The Second Sunday of Advent",
 
- title: "Advent Week 1: The God Who is Hidden",
+ title: "Keeping Watch in the Night",
 
  preacher: "Pastor Joshua Brown",
 
@@ -38,38 +38,32 @@ THE PSALM
 -------------------------------------------------------- */
 
 psalm: {
- reference: "Psalm 80:1-7, 16-18",
+ reference: "Psalm 85:1-2, 8-13",
  rubric: "Read together, the whole room, unhurried.",
  verses: [
-  { n: 1, a: "Hear, O Shepherd of Israel, leading Joseph like a flock;",
-   b: "shine forth, you that are enthroned upon the cherubim." },
+  { n: 1, a: "You have been gracious to your land, O LORD,",
+   b: "you have restored the good fortune of Jacob." },
 
-  { n: 2, a: "In the presence of Ephraim, Benjamin, and Manasseh,",
-   b: "stir up your strength and come to help us." },
+  { n: 2, a: "You have forgiven the iniquity of your people",
+   b: "and blotted out all their sins." },
 
-  { n: 3, a: "Restore us, O God of hosts;",
-   b: "show the light of your countenance, and we shall be saved." },
+  { n: 8, a: "I will listen to what the LORD God is saying,",
+   b: "for he is speaking peace to his faithful people and to those who turn their hearts to him." },
 
-  { n: 4, a: "O LORD God of hosts,",
-   b: "how long will you be angered despite the prayers of your people?" },
+  { n: 9, a: "Truly, his salvation is very near to those who fear him,",
+   b: "that his glory may dwell in our land." },
 
-  { n: 5, a: "You have fed them with the bread of tears;",
-   b: "you have given them bowls of tears to drink." },
+  { n: 10, a: "Mercy and truth have met together;",
+   b: "righteousness and peace have kissed each other." },
 
-  { n: 6, a: "You have made us the derision of our neighbors,",
-   b: "and our enemies laugh us to scorn." },
+  { n: 11, a: "Truth shall spring up from the earth,",
+   b: "and righteousness shall look down from heaven." },
 
-  { n: 7, a: "Restore us, O God of hosts;",
-   b: "show the light of your countenance, and we shall be saved." },
+  { n: 12, a: "The LORD will indeed grant prosperity,",
+   b: "and our land will yield its increase." },
 
-  { n: 16, a: "Let your hand be upon the man of your right hand,",
-   b: "the son of man you have made so strong for yourself." },
-
-  { n: 17, a: "And so will we never turn away from you;",
-   b: "give us life, that we may call upon your Name." },
-
-  { n: 18, a: "Restore us, O LORD God of hosts;",
-   b: "show the light of your countenance, and we shall be saved." }
+  { n: 13, a: "Righteousness shall go before him,",
+   b: "and peace shall be a pathway for his feet." }
 
  ]
 },
@@ -84,99 +78,106 @@ SONGS
 
  songs: [
 {
- title: "King Of Hearts",
+ title: "Abide",
  lyrics: [
   { label: "Verse 1", lines: [
-   "I saw the nails",
-   "I heard the hammer",
-   "King of the Jews",
-   "Carved into a wooden banner",
-   "Made You a crown",
-   "Bloodied Your temple",
-   "You could have come down",
-   "But in silence, we both trembled"
+   "For my waking breath, for my daily bread",
+   "I depend on you, I depend on you",
+   "For the sun to rise, for my sleep at night",
+   "I depend on You, I depend on You"
  ]},
   { label: "Chorus", lines: [
-   "You gave Your life, I gave You nothing",
-   "You poured me grace, I poured You poison",
-   "But still You drank my cup of shame",
-   "With all that I've done, could I be forgiven?",
-   "Is there still a way to enter Your kingdom?",
-   "I'm just a thief beside a King",
-   "King of hearts"
+   "You're the way, the truth and the life",
+   "You're the well that never runs dry",
+   "I'm the branch and You are the vine",
+   "Draw me close and teach me to abide"
  ]},
   { label: "Verse 2", lines: [
-   "I looked to my side",
-   "I only had seconds",
-   "Please remember we met",
-   "When You're seated high in Heaven",
-   "He spoke in a whisper",
-   "Looking deep in my eyes",
-   "Said, \"Son, this time tomorrow, we will be in paradise\""
+   "Where the Spirit leads as I'm following",
+   "I depend on You, I depend on You",
+   "For the victories still in front of me",
+   "I depend on You, I depend on You"
  ]},
-  { label: "Bridge", lines: [
-   "King of the poor, King of the lowly",
-   "King of the broken, King of the lonely",
-   "King of the hopeless, King of the gone-too-fars",
-   "King of hearts",
-   "King of the lost, King of the guilty",
-   "King of the misfits, King of the filthy",
-   "King of critics, King of the brand-new start",
-   "King of hearts"
- ]}
- ]
-},
-{
- title: "The First Noel",
- lyrics: [
-  { label: "Verse 1", lines: [
-   "The First Noel the Angels did say",
-   "Was to certain poor shepherds in fields as they lay",
-   "In fields where they lay keeping their sheep",
-   "On a cold winter's night that was so deep"
- ]},
-  { label: "Chorus", lines: [
-   "Noel Noel Noel Noel",
-   "Born is the King of Israel!"
- ]},
-  { label: "Verse 2", lines: [
-   "They looked up and saw a star",
-   "Shining in the East beyond them far",
-   "And to the earth it gave great light",
-   "And so it continued both day and night"
+  { label: "Chorus 2", lines: [
+   "You're the way, the truth and the life",
+   "You're the well that never runs dry",
+   "I'm the branch and You are the vine",
+   "Draw me close and teach me to abide",
+   "Be my strength, my song in the night",
+   "Be my all, my treasure, my prize",
+   "I am Yours forever You're mine",
+   "Draw me close and teach me to abide"
  ]},
   { label: "Verse 3", lines: [
-   "Then let us all with one accord",
-   "Sing praises to our heavenly Lord",
-   "That hath made Heaven and earth of nought",
-   "And with his blood mankind hath bought"
+   "When I pass through death as I enter rest",
+   "I depend on You, I depend on You",
+   "For eternal life to be raised with Christ",
+   "I depend on You, I depend on You"
+ ]},
+  { label: "Bridge", lines: [
+   "I depend on you",
+   "I depend on you",
+   "I depend on you",
+   "I depend on you"
  ]}
  ]
 },
 {
- title: "Christ Is Lower Still",
+ title: "Mary Did You Know",
  lyrics: [
   { label: "Verse 1", lines: [
-   "Breathe in reach out",
-   "Touch the hem of Your garment now",
-   "Help me heal me",
-   "My mind my body and soul"
- ]},
-  { label: "Chorus", lines: [
-   "Let the King descend",
-   "Living word made flesh",
-   "Lift this heavy heart",
-   "To Your throne, O God",
-   "In Your wounds I find",
-   "Room for all of mine",
-   "When from grace I fell",
-   "Christ was lower still"
+   "Mary did you know that your baby boy will one day walk on water?",
+   "Mary did you know that your baby boy will save our sons and daughters?",
+   "Did you know that your baby boy has come to make you new?",
+   "This child that you've delivered, will soon deliver you"
  ]},
   { label: "Verse 2", lines: [
-   "Humbly lowly",
-   "Jesus waits in the valley",
-   "My Savior suffers with me",
-   "With Him I'll rise again"
+   "Mary did you know that your baby boy will give sight to a blind man?",
+   "Mary did you know that your baby boy will calm a storm with his hand?",
+   "Did you know that your baby boy has walked where angels trod?",
+   "And when you kiss your little baby, you have kissed the face of God",
+   "Mary did you know, Mary did you know"
+ ]},
+  { label: "Bridge", lines: [
+   "The blind will see, the deaf will hear and the dead will live again",
+   "The lame will leap, the dumb will speak, the praises of the lamb"
+ ]}
+ ]
+},
+{
+ title: "Silent Night",
+ lyrics: [
+  { label: "Verse 1", lines: [
+   "Silent night holy night",
+   "All is calm all is bright",
+   "Round yon virgin mother and Child",
+   "Holy Infant so tender and mild",
+   "Sleep in heavenly peace",
+   "Sleep in heavenly peace"
+ ]},
+  { label: "Verse 2", lines: [
+   "Silent night holy night",
+   "Shepherds quake at the sight",
+   "Glories stream from heaven afar",
+   "Heav'nly hosts sing alleluia",
+   "Christ the Savior is born",
+   "Christ the Savior is born"
+ ]},
+  { label: "Verse 3", lines: [
+   "Silent night holy night",
+   "Son of God love's pure light",
+   "Radiant beams from Thy holy face",
+   "With the dawn of redeeming grace",
+   "Jesus Lord at Thy birth",
+   "Jesus Lord at Thy birth"
+ ]},
+  { label: "Verse 4", lines: [
+   "Silent night holy night",
+   "Wondrous star lend thy light",
+   "With the angels let us sing",
+   "Alleluia to our King",
+   "Christ the Savior is born",
+   "Christ the Savior is born"
  ]}
  ]
 }
@@ -190,7 +191,9 @@ ANNOUNCEMENTS
 
 announcements: [
  { title: "Midweek",
-  body: "Tuesday, December 1 at 7 PM at the Pastor's Study." },
+  body: "No midweek this week." },
+ { title: "Dream Christmas Party",
+  body: "Tuesday, December 15 at 7 PM at the Pastor's Study." },
 ],
 
 /* --------------------------------------------------------
@@ -201,9 +204,9 @@ PRAYER
 -------------------------------------------------------- */
 
 collect: {
- title: "The Collect for the First Sunday of Advent",
+ title: "The Collect for the Second Sunday of Advent",
  rubric: "Prayed together, out loud.",
- text: "Almighty God, give us grace to cast away the works of darkness, and put on the armor of light, now in the time of this mortal life in which your Son Jesus Christ came to visit us in great humility; that in the last day, when he shall come again in his glorious majesty to judge both the living and the dead, we may rise to the life immortal; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever."
+ text: "Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever."
 },
 
 /* --------------------------------------------------------
@@ -214,10 +217,9 @@ SERMON
 -------------------------------------------------------- */
 
 sermon: {
- title: "Advent Week 1: The God Who is Hidden",
+ title: "Keeping Watch in the Night",
  readings: [
-  { reference: "Isaiah 63:7-19" },
-  { reference: "Isaiah 9:1-7" },
+  { reference: "Mark 13:33-37 NRSV" },
  ]
 },
 
