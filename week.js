@@ -21,11 +21,11 @@ const WEEK = {
 THE HEADER
 -------------------------------------------------------- */
 
- date: "December 6, 2026",
+ date: "December 13, 2026",
 
- season: "The Second Sunday of Advent",
+ season: "The Third Sunday of Advent",
 
- title: "Keeping Watch in the Night",
+ title: "Joy in Decreasing",
 
  preacher: "Pastor Joshua Brown",
 
@@ -38,32 +38,29 @@ THE PSALM
 -------------------------------------------------------- */
 
 psalm: {
- reference: "Psalm 85:1-2, 8-13",
+ reference: "Psalm 126",
  rubric: "Read together, the whole room, unhurried.",
  verses: [
-  { n: 1, a: "You have been gracious to your land, O LORD,",
-   b: "you have restored the good fortune of Jacob." },
+  { n: 1, a: "When the LORD restored the fortunes of Zion,",
+   b: "then were we like those who dream." },
 
-  { n: 2, a: "You have forgiven the iniquity of your people",
-   b: "and blotted out all their sins." },
+  { n: 2, a: "Then was our mouth filled with laughter,",
+   b: "and our tongue with shouts of joy." },
 
-  { n: 8, a: "I will listen to what the LORD God is saying,",
-   b: "for he is speaking peace to his faithful people and to those who turn their hearts to him." },
+  { n: 3, a: "Then they said among the nations,",
+   b: "\"The LORD has done great things for them.\"" },
 
-  { n: 9, a: "Truly, his salvation is very near to those who fear him,",
-   b: "that his glory may dwell in our land." },
+  { n: 4, a: "The LORD has done great things for us,",
+   b: "and we are glad indeed." },
 
-  { n: 10, a: "Mercy and truth have met together;",
-   b: "righteousness and peace have kissed each other." },
+  { n: 5, a: "Restore our fortunes, O LORD,",
+   b: "like the watercourses of the Negev." },
 
-  { n: 11, a: "Truth shall spring up from the earth,",
-   b: "and righteousness shall look down from heaven." },
+  { n: 6, a: "Those who sowed with tears",
+   b: "will reap with songs of joy." },
 
-  { n: 12, a: "The LORD will indeed grant prosperity,",
-   b: "and our land will yield its increase." },
-
-  { n: 13, a: "Righteousness shall go before him,",
-   b: "and peace shall be a pathway for his feet." }
+  { n: 7, a: "Those who go out weeping, carrying the seed,",
+   b: "will come again with joy, shouldering their sheaves." }
 
  ]
 },
@@ -78,138 +75,127 @@ SONGS
 
  songs: [
 {
- title: "Abide",
+ title: "Joy to the World",
  lyrics: [
   { label: "Verse 1", lines: [
-   "For my waking breath, for my daily bread",
-   "I depend on you, I depend on you",
-   "For the sun to rise, for my sleep at night",
-   "I depend on You, I depend on You"
+   "Joy to the world, the Lord is come",
+   "Let earth receive her King",
+   "Let every heart prepare him room",
+   "And heaven and nature sing",
+   "And heaven and nature sing",
+   "And heaven, and heaven and nature sing"
+ ]},
+  { label: "Verse 2", lines: [
+   "Joy to the world, the Savior reigns",
+   "Let men their songs employ",
+   "While fields and floods, Rocks, hills, and plains",
+   "Repeat the sounding joy",
+   "Repeat the sounding joy",
+   "Repeat, repeat the sounding joy"
  ]},
   { label: "Chorus", lines: [
-   "You're the way, the truth and the life",
-   "You're the well that never runs dry",
-   "I'm the branch and You are the vine",
-   "Draw me close and teach me to abide"
- ]},
-  { label: "Verse 2", lines: [
-   "Where the Spirit leads as I'm following",
-   "I depend on You, I depend on You",
-   "For the victories still in front of me",
-   "I depend on You, I depend on You"
- ]},
-  { label: "Chorus 2", lines: [
-   "You're the way, the truth and the life",
-   "You're the well that never runs dry",
-   "I'm the branch and You are the vine",
-   "Draw me close and teach me to abide",
-   "Be my strength, my song in the night",
-   "Be my all, my treasure, my prize",
-   "I am Yours forever You're mine",
-   "Draw me close and teach me to abide"
+   "Joy to the world",
+   "Joy to the world",
+   "He is come"
  ]},
   { label: "Verse 3", lines: [
-   "When I pass through death as I enter rest",
-   "I depend on You, I depend on You",
-   "For eternal life to be raised with Christ",
-   "I depend on You, I depend on You"
+   "He rules the world with truth and grace",
+   "And makes the nations prove",
+   "And glories of his righteousness",
+   "And wonders of his love",
+   "And wonders of his love",
+   "And wonders, and wonders of his love"
  ]},
-  { label: "Bridge", lines: [
-   "I depend on you",
-   "I depend on you",
-   "I depend on you",
-   "I depend on you"
+  { label: "Outro Verse", lines: [
+   "Joy to the world, the Lord is come",
+   "Let earth receive her king",
+   "Let earth receive her king"
  ]}
  ]
 },
 {
- title: "Mary Did You Know",
+ title: "Gratitude",
  lyrics: [
   { label: "Verse 1", lines: [
-   "Mary, did you know",
-   "That your baby boy",
-   "Would one day walk on water?",
-   "Mary, did you know",
-   "That your baby boy",
-   "Would save our sons and daughters?",
-   "Did you know",
-   "That your baby boy",
-   "Has come to make you new?",
-   "This Child that you delivered",
-   "Will soon deliver you."
+   "All my words fall short",
+   "I got nothing new",
+   "How could I express",
+   "All my gratitude?"
  ]},
   { label: "Verse 2", lines: [
-   "Mary, did you know",
-   "That your baby boy",
-   "Will give sight to the blind man?",
-   "Mary, did you know",
-   "That your baby boy",
-   "Would calm a storm with His hand?",
-   "Did you know",
-   "That your baby boy",
-   "Has walked where angels trod?",
-   "And when you kiss your little baby",
-   "You've kissed the face of God?",
-   "Mary, did you know?",
-   "Oo, Mary, did you know?"
+   "I could sing these songs",
+   "As I often do",
+   "But every song must end",
+   "And you never do"
  ]},
-  { label: "Bridge", lines: [
-   "The blind will see",
-   "The deaf will hear;",
-   "The dead will live again!",
-   "The lame will leap",
-   "The dumb will speak",
-   "The praises of the Lamb!"
+  { label: "Chorus", lines: [
+   "So I throw up my hands",
+   "And praise You again and again",
+   "'Cause all that I have is a hallelujah",
+   "Hallelujah",
+   "And I know it's not much",
+   "But I've nothing else fit for a King",
+   "Except for a heart singing hallelujah",
+   "Hallelujah"
  ]},
   { label: "Verse 3", lines: [
-   "Mary, did you know",
-   "That your baby boy",
-   "Is the Lord of all creation?",
-   "Mary, did you know",
-   "That your baby boy",
-   "Will one day rule the nations?",
-   "Did you know",
-   "That your baby boy",
-   "Was heaven's perfect Lamb?",
-   "And the sleeping Child you're holdin'",
-   "Is the Great I Am!"
+   "I've got one response",
+   "I've got just one move",
+   "With my arm stretched wide",
+   "I will worship You"
+ ]},
+  { label: "Bridge", lines: [
+   "Come on, my soul. Don't you get shy on me",
+   "Lift up your song",
+   "'Cause you've got a lion inside of those lungs",
+   "Get up and praise the Lord"
+ ]},
+  { label: "Bridge Turnaround", lines: [
+   "Praise the Lord",
+   "Praise the Lord",
+   "Praise the Lord"
  ]}
  ]
 },
 {
- title: "Silent Night",
+ title: "Noel (He Is Born)",
  lyrics: [
   { label: "Verse 1", lines: [
-   "Silent night holy night",
-   "All is calm all is bright",
-   "Round yon virgin mother and Child",
-   "Holy Infant so tender and mild",
-   "Sleep in heavenly peace",
-   "Sleep in heavenly peace"
+   "The first Noel, the angel did say",
+   "Was to certain poor shepherds in fields as they lay",
+   "In fields where they lay keeping their sheep",
+   "On a cold winter's night that was so deep"
+ ]},
+  { label: "Chorus", lines: [
+   "Noel, Noel",
+   "Noel, Noel",
+   "Born is the King of Israel"
  ]},
   { label: "Verse 2", lines: [
-   "Silent night holy night",
-   "Shepherds quake at the sight",
-   "Glories stream from heaven afar",
-   "Heav'nly hosts sing alleluia",
-   "Christ the Savior is born",
-   "Christ the Savior is born"
+   "Now let us all with one accord",
+   "Sing praises to our heavenly Lord",
+   "That hath made Heaven and Earth of naught",
+   "And with his blood mankind has bought"
  ]},
-  { label: "Verse 3", lines: [
-   "Silent night holy night",
-   "Son of God love's pure light",
-   "Radiant beams from Thy holy face",
-   "With the dawn of redeeming grace",
-   "Jesus Lord at Thy birth",
-   "Jesus Lord at Thy birth"
+  { label: "Bridge 1", lines: [
+   "He is born, He is born",
+   "The Son of God has come to dwell",
+   "The King of kings and Lord of lords",
+   "Emmanuel",
+   "He is born, He is born",
+   "Hope for all, now, go and tell",
+   "He has come to save the world",
+   "We sing Noel"
  ]},
-  { label: "Verse 4", lines: [
-   "Silent night holy night",
-   "Wondrous star lend thy light",
-   "With the angels let us sing",
-   "Alleluia to our King",
-   "Christ the Savior is born",
-   "Christ the Savior is born"
+  { label: "Bridge 2", lines: [
+   "Noel, Noel",
+   "Noel, Noel",
+   "The King of kings and Lord of lords",
+   "Emmanuel",
+   "Noel, Noel",
+   "Noel, Noel",
+   "He has come to save the world",
+   "We sing Noel, Noel"
  ]}
  ]
 }
@@ -222,10 +208,8 @@ ANNOUNCEMENTS
 -------------------------------------------------------- */
 
 announcements: [
- { title: "Midweek",
-  body: "No midweek this week." },
  { title: "Dream Christmas Party",
-  body: "Tuesday, December 15 at 7 PM at the Pastor's Study." },
+  body: "This Tuesday at the Pastor's Study. Sign up sheet for food is in GroupMe or back at the coffee area." },
 ],
 
 /* --------------------------------------------------------
@@ -236,9 +220,9 @@ PRAYER
 -------------------------------------------------------- */
 
 collect: {
- title: "The Collect for the Second Sunday of Advent",
+ title: "The Collect for the Third Sunday of Advent",
  rubric: "Prayed together, out loud.",
- text: "Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever."
+ text: "Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever."
 },
 
 /* --------------------------------------------------------
@@ -249,9 +233,9 @@ SERMON
 -------------------------------------------------------- */
 
 sermon: {
- title: "Keeping Watch in the Night",
+ title: "Joy in Decreasing",
  readings: [
-  { reference: "Mark 13:33-37 NRSV" },
+  { reference: "John 3:22-30" },
  ]
 },
 
