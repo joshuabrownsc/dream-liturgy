@@ -21,11 +21,11 @@ const WEEK = {
 THE HEADER
 -------------------------------------------------------- */
 
- date: "December 13, 2026",
+ date: "December 20, 2026",
 
- season: "The Third Sunday of Advent",
+ season: "The Fourth Sunday of Advent",
 
- title: "Joy in Decreasing",
+ title: "Love as the Reason",
 
  preacher: "Pastor Joshua Brown",
 
@@ -38,29 +38,65 @@ THE PSALM
 -------------------------------------------------------- */
 
 psalm: {
- reference: "Psalm 126",
+ reference: "Psalm 132",
  rubric: "Read together, the whole room, unhurried.",
  verses: [
-  { n: 1, a: "When the LORD restored the fortunes of Zion,",
-   b: "then were we like those who dream." },
+  { n: 1, a: "LORD, remember David,",
+   b: "and all the hardships he endured;" },
 
-  { n: 2, a: "Then was our mouth filled with laughter,",
-   b: "and our tongue with shouts of joy." },
+  { n: 2, a: "How he swore an oath to the LORD",
+   b: "and vowed a vow to the Mighty One of Jacob:" },
 
-  { n: 3, a: "Then they said among the nations,",
-   b: "\"The LORD has done great things for them.\"" },
+  { n: 3, a: "\"I will not come under the roof of my house,\"",
+   b: "nor climb up into my bed;" },
 
-  { n: 4, a: "The LORD has done great things for us,",
-   b: "and we are glad indeed." },
+  { n: 4, a: "I will not allow my eyes to sleep,",
+   b: "nor let my eyelids slumber;" },
 
-  { n: 5, a: "Restore our fortunes, O LORD,",
-   b: "like the watercourses of the Negev." },
+  { n: 5, a: "Until I find a place for the LORD,",
+   b: "a dwelling for the Mighty One of Jacob.\"" },
 
-  { n: 6, a: "Those who sowed with tears",
-   b: "will reap with songs of joy." },
+  { n: 6, a: "\"The ark! We heard it was in Ephratah;",
+   b: "we found it in the fields of Jearim." },
 
-  { n: 7, a: "Those who go out weeping, carrying the seed,",
-   b: "will come again with joy, shouldering their sheaves." }
+  { n: 7, a: "Let us go to God's dwelling place;",
+   b: "let us fall upon our knees before his footstool.\"" },
+
+  { n: 8, a: "Arise, O LORD, into your resting-place,",
+   b: "you and the ark of your strength." },
+
+  { n: 9, a: "Let your priests be clothed with righteousness;",
+   b: "let your faithful people sing with joy." },
+
+  { n: 10, a: "For your servant David's sake,",
+   b: "do not turn away the face of your Anointed." },
+
+  { n: 11, a: "The LORD has sworn an oath to David;",
+   b: "in truth, he will not break it:" },
+
+  { n: 12, a: "\"A son, the fruit of your body",
+   b: "will I set upon your throne." },
+
+  { n: 13, a: "If your children keep my covenant and my testimonies that I shall teach them,",
+   b: "their children will sit upon your throne for evermore.\"" },
+
+  { n: 14, a: "For the LORD has chosen Zion;",
+   b: "he has desired her for his habitation:" },
+
+  { n: 15, a: "\"This shall be my resting-place for ever;",
+   b: "here will I dwell, for I delight in her." },
+
+  { n: 16, a: "I will surely bless her provisions,",
+   b: "and satisfy her poor with bread." },
+
+  { n: 17, a: "I will clothe her priests with salvation,",
+   b: "and her faithful people will rejoice and sing." },
+
+  { n: 18, a: "There will I make the horn of David flourish;",
+   b: "I have prepared a lamp for my Anointed." },
+
+  { n: 19, a: "As for his enemies, I will clothe them with shame;",
+   b: "but as for him, his crown will shine.\"" }
 
  ]
 },
@@ -75,127 +111,122 @@ SONGS
 
  songs: [
 {
- title: "Joy to the World",
+ title: "Go, Tell It on the Mountain",
  lyrics: [
+  { label: "Refrain", lines: [
+   "Go, tell it on the mountain,",
+   "Over the hills and everywhere.",
+   "Go, tell it on the mountain",
+   "That Jesus Christ is born."
+ ]},
   { label: "Verse 1", lines: [
-   "Joy to the world, the Lord is come",
-   "Let earth receive her King",
-   "Let every heart prepare him room",
-   "And heaven and nature sing",
-   "And heaven and nature sing",
-   "And heaven, and heaven and nature sing"
+   "While shepherds kept their watching",
+   "O'er silent flocks by night,",
+   "Behold thru-out the heavens",
+   "There shone a holy light."
  ]},
   { label: "Verse 2", lines: [
-   "Joy to the world, the Savior reigns",
-   "Let men their songs employ",
-   "While fields and floods, Rocks, hills, and plains",
-   "Repeat the sounding joy",
-   "Repeat the sounding joy",
-   "Repeat, repeat the sounding joy"
- ]},
-  { label: "Chorus", lines: [
-   "Joy to the world",
-   "Joy to the world",
-   "He is come"
+   "The shepherds feared and trembled",
+   "When lo! above the earth",
+   "Rang out the angel chorus",
+   "That hailed our Savior's birth."
  ]},
   { label: "Verse 3", lines: [
-   "He rules the world with truth and grace",
-   "And makes the nations prove",
-   "And glories of his righteousness",
-   "And wonders of his love",
-   "And wonders of his love",
-   "And wonders, and wonders of his love"
- ]},
-  { label: "Outro Verse", lines: [
-   "Joy to the world, the Lord is come",
-   "Let earth receive her king",
-   "Let earth receive her king"
+   "Down in a lowly manger",
+   "The humble Christ was born,",
+   "And God sent us salvation",
+   "That blessed Christmas morn."
  ]}
  ]
 },
 {
- title: "Gratitude",
+ title: "The First Noel",
  lyrics: [
   { label: "Verse 1", lines: [
-   "All my words fall short",
-   "I got nothing new",
-   "How could I express",
-   "All my gratitude?"
- ]},
-  { label: "Verse 2", lines: [
-   "I could sing these songs",
-   "As I often do",
-   "But every song must end",
-   "And you never do"
- ]},
-  { label: "Chorus", lines: [
-   "So I throw up my hands",
-   "And praise You again and again",
-   "'Cause all that I have is a hallelujah",
-   "Hallelujah",
-   "And I know it's not much",
-   "But I've nothing else fit for a King",
-   "Except for a heart singing hallelujah",
-   "Hallelujah"
- ]},
-  { label: "Verse 3", lines: [
-   "I've got one response",
-   "I've got just one move",
-   "With my arm stretched wide",
-   "I will worship You"
- ]},
-  { label: "Bridge", lines: [
-   "Come on, my soul. Don't you get shy on me",
-   "Lift up your song",
-   "'Cause you've got a lion inside of those lungs",
-   "Get up and praise the Lord"
- ]},
-  { label: "Bridge Turnaround", lines: [
-   "Praise the Lord",
-   "Praise the Lord",
-   "Praise the Lord"
- ]}
- ]
-},
-{
- title: "Noel (He Is Born)",
- lyrics: [
-  { label: "Verse 1", lines: [
-   "The first Noel, the angel did say",
+   "The First Noel the Angels did say",
    "Was to certain poor shepherds in fields as they lay",
    "In fields where they lay keeping their sheep",
    "On a cold winter's night that was so deep"
  ]},
   { label: "Chorus", lines: [
-   "Noel, Noel",
-   "Noel, Noel",
-   "Born is the King of Israel"
+   "Noel Noel Noel Noel",
+   "Born is the King of Israel!"
  ]},
   { label: "Verse 2", lines: [
-   "Now let us all with one accord",
+   "They looked up and saw a star",
+   "Shining in the East beyond them far",
+   "And to the earth it gave great light",
+   "And so it continued both day and night"
+ ]},
+  { label: "Verse 3", lines: [
+   "Then let us all with one accord",
    "Sing praises to our heavenly Lord",
-   "That hath made Heaven and Earth of naught",
-   "And with his blood mankind has bought"
+   "That hath made Heaven and earth of nought",
+   "And with his blood mankind hath bought"
+ ]}
+ ]
+},
+{
+ title: "Silent Night",
+ lyrics: [
+  { label: "Verse 1", lines: [
+   "Silent night, holy night,",
+   "All is calm, all is bright",
+   "Round yon virgin mother and child.",
+   "Holy infant so tender and mild,",
+   "Sleep in heavenly peace.",
+   "Sleep in heavenly peace."
  ]},
-  { label: "Bridge 1", lines: [
-   "He is born, He is born",
-   "The Son of God has come to dwell",
-   "The King of kings and Lord of lords",
-   "Emmanuel",
-   "He is born, He is born",
-   "Hope for all, now, go and tell",
-   "He has come to save the world",
-   "We sing Noel"
+  { label: "Verse 2", lines: [
+   "Silent night, holy night,",
+   "Shepherds quake at the sight,",
+   "Glories stream from heaven afar,",
+   "Heavenly hosts sing alleluia;",
+   "Christ the Savior, is born!",
+   "Christ the Savior, is born!"
  ]},
-  { label: "Bridge 2", lines: [
-   "Noel, Noel",
-   "Noel, Noel",
-   "The King of kings and Lord of lords",
-   "Emmanuel",
-   "Noel, Noel",
-   "Noel, Noel",
-   "He has come to save the world",
-   "We sing Noel, Noel"
+  { label: "Verse 3", lines: [
+   "Silent night, holy night,",
+   "Son of God, love's pure light",
+   "Radiant beams from thy holy face,",
+   "With the dawn of redeeming grace,",
+   "Jesus, Lord, at thy birth.",
+   "Jesus, Lord, at thy birth."
+ ]}
+ ]
+},
+{
+ title: "Away in a Manger",
+ lyrics: [
+  { label: "Verse 1", lines: [
+   "Away in a manger",
+   "No crib for a bed",
+   "The little Lord Jesus",
+   "Laid down His sweet head",
+   "The stars in the bright sky",
+   "Looked down where He lay",
+   "The little Lord Jesus",
+   "Asleep on the hay"
+ ]},
+  { label: "Verse 2", lines: [
+   "The cattle are lowing",
+   "The Baby awakes",
+   "But little Lord Jesus",
+   "No crying He makes",
+   "I love You, Lord Jesus",
+   "Look down from the sky",
+   "And stay by my side",
+   "Until morning is nigh"
+ ]},
+  { label: "Verse 3", lines: [
+   "Be near me, Lord Jesus",
+   "I ask You to stay",
+   "Close by me forever",
+   "And love me I pray",
+   "Bless all the dear children",
+   "In Your tender care",
+   "And fit us for heaven",
+   "To live with You there"
  ]}
  ]
 }
@@ -208,8 +239,10 @@ ANNOUNCEMENTS
 -------------------------------------------------------- */
 
 announcements: [
- { title: "Dream Christmas Party",
-  body: "This Tuesday at the Pastor's Study. Sign up sheet for food is in GroupMe or back at the coffee area." },
+ { title: "No Church Next Sunday",
+  body: "Sunday, December 27." },
+ { title: "Year-End Gifts",
+  body: "Give your year-end gifts today (and before December 31)." },
 ],
 
 /* --------------------------------------------------------
@@ -220,9 +253,9 @@ PRAYER
 -------------------------------------------------------- */
 
 collect: {
- title: "The Collect for the Third Sunday of Advent",
+ title: "The Collect for the Fourth Sunday of Advent",
  rubric: "Prayed together, out loud.",
- text: "Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever."
+ text: "Purify our conscience, Almighty God, by your daily visitation, that your Son Jesus Christ, at his coming, may find in us a mansion prepared for himself; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever."
 },
 
 /* --------------------------------------------------------
@@ -233,9 +266,10 @@ SERMON
 -------------------------------------------------------- */
 
 sermon: {
- title: "Joy in Decreasing",
+ title: "Love as the Reason",
  readings: [
-  { reference: "John 3:22-30" },
+  { reference: "Romans 16:25-27" },
+  { reference: "Luke 2:1-20 NRSV" },
  ]
 },
 
